@@ -7,7 +7,7 @@
     profiles.default.extensions = with pkgs.vscode-marketplace; [
       anthropic.claude-code
       bbenoist.nix
-      codemos.codemos-modern
+      monokai.theme-monokai-pro-vscode
       dart-code.dart-code
       dart-code.flutter
       kaiqun.build-runner

@@ -62,7 +62,7 @@
       "cc-switch"
       "wechatwebdevtools"
       "dbx"
-      "karabiner-elements"
+      # "karabiner-elements"
     ];
 
     brews = [

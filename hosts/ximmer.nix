@@ -56,7 +56,7 @@
       "manico"
       # "wechatwebdevtools"
       "dbx"
-      "karabiner-elements"
+      # "karabiner-elements"
     ];
 
     brews = [

@@ -56,14 +56,14 @@
       "orbstack"
       "maccy"
       "gitup-app"
-      "dbeaver-community"
       "tencent-lemon"
       "grandperspective"
       "manico"
-      "thaw"
       "cc-switch"
       "wechatwebdevtools"
       "dbx"
+      "karabiner-elements"
+      "wetype"
     ];
 
     brews = [

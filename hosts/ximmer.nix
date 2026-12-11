@@ -57,7 +57,6 @@
       # "wechatwebdevtools"
       "dbx"
       "karabiner-elements"
-      "wetype"
     ];
 
     brews = [
